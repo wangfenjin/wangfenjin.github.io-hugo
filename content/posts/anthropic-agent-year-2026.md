@@ -28,7 +28,7 @@ description: "只用 Anthropic 官网、工程博客、产品文档、系统卡�
 - **大模型不会吃掉一切。** 高频窄判断、垂直专用模型、专有数据和调度权，是 Anthropic 尚未覆盖或难以守住的地方，也是其他公司的机会。
 
 <div style="text-align: center;">
-  <img src="/img/anthropic-agent-year-fig01.png" alt="图 1 · 资料：Anthropic 产品发布、工程博客与安全政策" style="width: 760px; max-width: 100%; height: auto;" />
+  <img src="/img/anthropic-agent-year-fig01.png" alt="图 1 · 资料：Anthropic 产品发布、工程博客与安全政策" style="display: block; margin: 0 auto; width: 100%; max-width: 900px; height: auto; border-radius: 6px;" />
   <div style="font-size: 0.85em; opacity: 0.75;">图 1 · 资料：Anthropic 产品发布、工程博客与安全政策</div>
 </div>
 
@@ -37,7 +37,7 @@ description: "只用 Anthropic 官网、工程博客、产品文档、系统卡�
 回看这一年，Anthropic 的重心依次落在四个地方：先打地基，开放协议、整理评测方法、推出 agent teams；再把内部工具产品化；然后开放最强的模型；最后在 agent 产生的流量下重建自己的基础设施。每一步都比上一步离“模型本身”更远。
 
 <div style="text-align: center;">
-  <img src="/img/anthropic-agent-year-fig02.png" alt="图 2 · 资料：Anthropic 新闻稿、产品更新日志与工程博客" style="width: 760px; max-width: 100%; height: auto;" />
+  <img src="/img/anthropic-agent-year-fig02.png" alt="图 2 · 资料：Anthropic 新闻稿、产品更新日志与工程博客" style="display: block; margin: 0 auto; width: 100%; max-width: 900px; height: auto; border-radius: 6px;" />
   <div style="font-size: 0.85em; opacity: 0.75;">图 2 · 资料：Anthropic 新闻稿、产品更新日志与工程博客</div>
 </div>
 
@@ -52,7 +52,7 @@ Fable 5.2 的系统卡里有两个放在一起看才有意思的数字。一边�
 供给结构也变了。这一年 Anthropic 发布了 13 个模型，Opus 线每 6 到 10 周更新一次，并在 Opus 之上新增了 Mythos 级：4 月以 Mythos Preview 的形式只开放给少数机构，6 月以 Fable 5 公开，并加上了额外的安全分类器。顶端能力稀缺，但下放得很快。
 
 <div style="text-align: center;">
-  <img src="/img/anthropic-agent-year-fig03.png" alt="图 3 · 资料：Anthropic 模型发布页与定价页" style="width: 760px; max-width: 100%; height: auto;" />
+  <img src="/img/anthropic-agent-year-fig03.png" alt="图 3 · 资料：Anthropic 模型发布页与定价页" style="display: block; margin: 0 auto; width: 100%; max-width: 900px; height: auto; border-radius: 6px;" />
   <div style="font-size: 0.85em; opacity: 0.75;">图 3 · 资料：Anthropic 模型发布页与定价页</div>
 </div>
 
@@ -63,7 +63,7 @@ Fable 5.2 的系统卡里有两个放在一起看才有意思的数字。一边�
 Anthropic 在 4 月发布 Managed Agents 时，把 agent 拆成了三部分：记录一切的会话日志、负责思考的“大脑”（harness）和负责动手的“手”（沙箱）。拆开之后，一只手坏了可以换一只，大脑不受影响；容器也不必预先启动，首 token 的中位延迟因此降了约 60%。这已经是 harness 在一年里的第三代。
 
 <div style="text-align: center;">
-  <img src="/img/anthropic-agent-year-fig04.png" alt="图 4 · 资料：Anthropic 工程博客（2025.11、2026.3、2026.4）与产品更新日志" style="width: 760px; max-width: 100%; height: auto;" />
+  <img src="/img/anthropic-agent-year-fig04.png" alt="图 4 · 资料：Anthropic 工程博客（2025.11、2026.3、2026.4）与产品更新日志" style="display: block; margin: 0 auto; width: 100%; max-width: 900px; height: auto; border-radius: 6px;" />
   <div style="font-size: 0.85em; opacity: 0.75;">图 4 · 资料：Anthropic 工程博客（2025.11、2026.3、2026.4）与产品更新日志</div>
 </div>
 
@@ -80,7 +80,7 @@ Anthropic 在 4 月发布 Managed Agents 时，把 agent 拆成了三部分：�
 这条经验此后贯穿了 Anthropic 的产品线：生成交给 agent，验证交给另一个独立的 agent，人退到定义标准和审批策略的位置。
 
 <div style="text-align: center;">
-  <img src="/img/anthropic-agent-year-fig05.png" alt="图 5 · 资料：Anthropic 工程博客与 Claude Code、Managed Agents 产品文档" style="width: 760px; max-width: 100%; height: auto;" />
+  <img src="/img/anthropic-agent-year-fig05.png" alt="图 5 · 资料：Anthropic 工程博客与 Claude Code、Managed Agents 产品文档" style="display: block; margin: 0 auto; width: 100%; max-width: 900px; height: auto; border-radius: 6px;" />
   <div style="font-size: 0.85em; opacity: 0.75;">图 5 · 资料：Anthropic 工程博客与 Claude Code、Managed Agents 产品文档</div>
 </div>
 
@@ -99,7 +99,7 @@ Code Review 3 月研究预览、10 月正式发布，多数评审从约 20 分�
 压力还来自能力本身。Opus 4.6 两周内在 Firefox 里找到 22 个漏洞，而下一代模型的攻击能力又跳了一大截。
 
 <div style="text-align: center;">
-  <img src="/img/anthropic-agent-year-fig06.png" alt="图 6 · 资料：Anthropic 前沿红队博客与《Claude Mythos Preview&#39;s cybersecurity capabilities》" style="width: 760px; max-width: 100%; height: auto;" />
+  <img src="/img/anthropic-agent-year-fig06.png" alt="图 6 · 资料：Anthropic 前沿红队博客与《Claude Mythos Preview&#39;s cybersecurity capabilities》" style="display: block; margin: 0 auto; width: 100%; max-width: 900px; height: auto; border-radius: 6px;" />
   <div style="font-size: 0.85em; opacity: 0.75;">图 6 · 资料：Anthropic 前沿红队博客与《Claude Mythos Preview&#39;s cybersecurity capabilities》</div>
 </div>
 
@@ -114,7 +114,7 @@ Anthropic 内部 agent 的工作时长已是员工的 6 倍，但约 80% 的会�
 把这一年的工程博文按时间排开，能看到一条清晰的瓶颈迁移路径。每解决一个瓶颈，下一个就出现，而每个瓶颈的解法最后都变成了产品或博文。
 
 <div style="text-align: center;">
-  <img src="/img/anthropic-agent-year-fig07.png" alt="图 7 · 资料：Anthropic 工程博客、Anthropic Institute 研究与产品更新日志" style="width: 760px; max-width: 100%; height: auto;" />
+  <img src="/img/anthropic-agent-year-fig07.png" alt="图 7 · 资料：Anthropic 工程博客、Anthropic Institute 研究与产品更新日志" style="display: block; margin: 0 auto; width: 100%; max-width: 900px; height: auto; border-radius: 6px;" />
   <div style="font-size: 0.85em; opacity: 0.75;">图 7 · 资料：Anthropic 工程博客、Anthropic Institute 研究与产品更新日志</div>
 </div>
 
@@ -123,7 +123,7 @@ Anthropic 内部 agent 的工作时长已是员工的 6 倍，但约 80% 的会�
 分工本身也在变。Anthropic 的研究发现，人做约 70% 的规划决策，Claude 做约 80% 的执行决策；而在 Anthropic 内部，员工花在“元工作”上的时间越来越多，即为 agent 做工具、监控 agent 的流水线。
 
 <div style="text-align: center;">
-  <img src="/img/anthropic-agent-year-fig08.png" alt="图 8 · 资料：Anthropic《How employment is changing at Anthropic》、R&amp;D 自动化指数与 Claude Code 使用研究" style="width: 760px; max-width: 100%; height: auto;" />
+  <img src="/img/anthropic-agent-year-fig08.png" alt="图 8 · 资料：Anthropic《How employment is changing at Anthropic》、R&amp;D 自动化指数与 Claude Code 使用研究" style="display: block; margin: 0 auto; width: 100%; max-width: 900px; height: auto; border-radius: 6px;" />
   <div style="font-size: 0.85em; opacity: 0.75;">图 8 · 资料：Anthropic《How employment is changing at Anthropic》、R&amp;D 自动化指数与 Claude Code 使用研究</div>
 </div>
 
@@ -138,7 +138,7 @@ Anthropic 让 9 个 Opus 4.6 agent 自主做一项“弱模型监督强模型”
 关键问题是：什么时候算“AI 大幅加速了 AI 研发”？2 月的 RSP 3.0 把它写成了政策阈值，3.1 明确为整体能力进展速度翻倍。8 月的风险报告称内部研发明显加快、但尚未到 2 倍；11 月的 Fable 5.2 系统卡给出了约 1.88 倍的估计。
 
 <div style="text-align: center;">
-  <img src="/img/anthropic-agent-year-fig09.png" alt="图 9 · 资料：Claude Fable 5.2 系统卡、Anthropic RSP 3.x" style="width: 760px; max-width: 100%; height: auto;" />
+  <img src="/img/anthropic-agent-year-fig09.png" alt="图 9 · 资料：Claude Fable 5.2 系统卡、Anthropic RSP 3.x" style="display: block; margin: 0 auto; width: 100%; max-width: 900px; height: auto; border-radius: 6px;" />
   <div style="font-size: 0.85em; opacity: 0.75;">图 9 · 资料：Claude Fable 5.2 系统卡、Anthropic RSP 3.x</div>
 </div>
 
@@ -150,14 +150,28 @@ RSI 已经从哲学议题变成了工程和政策议题。按目前的估计和�
 
 把前面六个方向放在一起看：一年里都有实质进展，但成熟度差别很大。模型已经可以直接采购，运行时、验证和安全大多还在 beta 或有残余风险，治理刚刚起步。下表的成熟度为我们的评估。成熟度越低的地方，格局也越未定，这正是下一节要讨论的问题。
 
-| 方向           | 2025 年 12 月                           | 2026 年 12 月                                                    | 一年进展 | 成熟度                    |
-|----------------|-----------------------------------------|------------------------------------------------------------------|----------|---------------------------|
-| 模型           | Opus 4.5 是最强公开模型                 | 新增 Mythos 级并公开（带分类器），已有连续运行数天的案例         | 很大     | 高：可直接采购            |
-| 运行时与编排   | harness 靠客户自建，单 agent 跨会话交接 | 托管运行时 + 记忆 + 多 agent 编排，可协调 1,000 多个子 agent     | 很大     | 中：多数能力仍为 beta     |
-| 验证与评测     | 以轻量的 GitHub Action 做代码审查       | Code Review GA，Claude Ship 覆盖审查、修复、审批；评测方法科学化 | 大       | 中：自动审批仍为 beta     |
-| 安全与可控     | 审批弹窗 + 操作系统沙箱                 | auto mode 成为默认，全产品环境隔离，能力分级开放                 | 大       | 中：注入与越权仍有残余    |
-| 人机协作与产品 | Claude Code 与聊天                      | Cowork、Tag、Duet 及三个垂直产品，再收拢为一个 Claude            | 很大     | 中：主动式 agent 仍在预览 |
-| RSI 与治理     | RSP 2.x，没有公开的研发自动化测量       | RSP 3.x 阈值、研发自动化指数、1.88 倍加速估计                    | 大       | 低：测量与验证方法刚起步  |
+<table style="width: 100%; table-layout: fixed;">
+<colgroup>
+<col style="width: 15%;" />
+<col style="width: 28%;" />
+<col style="width: 37%;" />
+<col style="width: 20%;" />
+</colgroup>
+<thead><tr>
+<th>方向</th>
+<th>2025 年 12 月</th>
+<th>2026 年 12 月</th>
+<th>成熟度</th>
+</tr></thead>
+<tbody>
+<tr><td style="white-space: nowrap;">模型</td><td>Opus 4.5 是最强公开模型</td><td>新增 Mythos 级并公开（带分类器），已有连续运行数天的案例</td><td>高：可直接采购</td></tr>
+<tr><td style="white-space: nowrap;">运行时与编排</td><td>harness 靠客户自建，单 agent 跨会话交接</td><td>托管运行时 + 记忆 + 多 agent 编排，可协调 1,000 多个子 agent</td><td>中：多数能力仍为 beta</td></tr>
+<tr><td style="white-space: nowrap;">验证与评测</td><td>以轻量的 GitHub Action 做代码审查</td><td>Code Review GA，Claude Ship 覆盖审查、修复、审批；评测方法科学化</td><td>中：自动审批仍为 beta</td></tr>
+<tr><td style="white-space: nowrap;">安全与可控</td><td>审批弹窗 + 操作系统沙箱</td><td>auto mode 成为默认，全产品环境隔离，能力分级开放</td><td>中：注入与越权仍有残余</td></tr>
+<tr><td style="white-space: nowrap;">人机协作与产品</td><td>Claude Code 与聊天</td><td>Cowork、Tag、Duet 及三个垂直产品，再收拢为一个 Claude</td><td>中：主动式 agent 仍在预览</td></tr>
+<tr><td style="white-space: nowrap;">RSI 与治理</td><td>RSP 2.x，没有公开的研发自动化测量</td><td>RSP 3.x 阈值、研发自动化指数、1.88 倍加速估计</td><td>低：测量与验证方法刚起步</td></tr>
+</tbody>
+</table>
 
 ## 挑战：Anthropic 会吃掉一切吗？
 
@@ -168,7 +182,7 @@ RSI 已经从哲学议题变成了工程和政策议题。按目前的估计和�
 agent 的规模越大，系统里简单调用的比重就越高：分类、路由、抽取、校验。业界这一年对“小而专”的模型讨论很多，它们只做判断、不生成长文本，用极低的成本和延迟，换取在单一任务上不输大模型的表现。Anthropic 的应对可以归为三种。
 
 <div style="text-align: center;">
-  <img src="/img/anthropic-agent-year-fig10.png" alt="图 10 · 资料：Claude Haiku 5.5 发布页、The advisor strategy、Claude Opus 5 系统卡与 Anthropic Safeguards 博客" style="width: 760px; max-width: 100%; height: auto;" />
+  <img src="/img/anthropic-agent-year-fig10.png" alt="图 10 · 资料：Claude Haiku 5.5 发布页、The advisor strategy、Claude Opus 5 系统卡与 Anthropic Safeguards 博客" style="display: block; margin: 0 auto; width: 100%; max-width: 900px; height: auto; border-radius: 6px;" />
   <div style="font-size: 0.85em; opacity: 0.75;">图 10 · 资料：Claude Haiku 5.5 发布页、The advisor strategy、Claude Opus 5 系统卡与 Anthropic Safeguards 博客</div>
 </div>
 
@@ -197,7 +211,7 @@ Anthropic 9 月的滥用报告把“非法蒸馏”列为七类滥用之一，�
 ### 结论：大模型会吃掉中间层，但吃不掉一切
 
 <div style="text-align: center;">
-  <img src="/img/anthropic-agent-year-fig11.png" alt="图 11 · 本报告归纳，依据本节引用的 Anthropic 一手资料" style="width: 760px; max-width: 100%; height: auto;" />
+  <img src="/img/anthropic-agent-year-fig11.png" alt="图 11 · 本报告归纳，依据本节引用的 Anthropic 一手资料" style="display: block; margin: 0 auto; width: 100%; max-width: 900px; height: auto; border-radius: 6px;" />
   <div style="font-size: 0.85em; opacity: 0.75;">图 11 · 本报告归纳，依据本节引用的 Anthropic 一手资料</div>
 </div>
 
@@ -209,16 +223,30 @@ Anthropic 9 月的滥用报告把“非法蒸馏”列为七类滥用之一，�
 
 以下是我们基于上述资料的判断，并非 Anthropic 的表态。每条都附上可以用来验证或推翻它的信号。
 
-| 判断                                                   | 依据                                                                                                 | 信心 | 观察信号                                                                 |
-|--------------------------------------------------------|------------------------------------------------------------------------------------------------------|------|--------------------------------------------------------------------------|
-| “一个人指挥一群 agent”成为知识工作的主流方式           | Anthropic 内部 agent 时长已是员工的 6 倍；auto mode 成为默认；agent view、Routines、手机推送密集上线 | 高   | 会话管理类功能的发布密度；“为 agent 做工具”类工作的占比                  |
-| 能力开放与身份、用途验证深度绑定                       | Glasswing；Mythos 只给审核过的机构；网络安全与生命科学的验证计划                                     | 高   | 更多行业的验证计划；企业版的身份与权限功能                               |
-| 托管 agent 运行时成为企业标配，竞争从模型延伸到运行时  | Managed Agents 一年内叠加记忆、编排、评分、工作流，并上线 Bedrock                                    | 中高 | 主要能力从 beta 转 GA；上线更多云平台                                    |
-| 代码评审和常规审批大部分交给 agent，人转为制定审批策略 | Claude Ship 已包含按策略审批的 Claude Approvals                                                      | 中   | Claude Approvals 转 GA；审批策略文件普及                                 |
-| 多 agent 治理工具（审计、信誉、职责分离）成为新品类    | 前沿红队发现从众、合谋、内部破坏；作者明确呼吁审计记录和职责分离                                     | 中   | 产品中出现 agent 身份、审计日志和信誉机制                                |
-| 主动式 agent 走向大众                                  | Claude Duet 预览；Cowork 会话在云端持续运行                                                          | 中   | Duet 扩大开放范围、接入支付与更多应用                                    |
-| AI 研发加速正式跨过 2 倍阈值                           | 当前估计 1.88 倍，区间上限 2.28；8 月风险报告称已出现早期迹象                                        | 中   | 下一份风险报告和系统卡的判定；Anthropic 承诺发布的加速分析               |
-| 专用小模型与垂直模型分走高频调用，大模型转向顾问与调度 | Haiku 5.5 降价至十分之一；advisor 工具；蛋白设计中 Claude 调度公开专用模型                           | 中高 | Haiku 是否继续降价；是否推出微调服务；advisor 是否接受非 Claude 执行模型 |
+<table style="width: 100%; table-layout: fixed;">
+<colgroup>
+<col style="width: 29%;" />
+<col style="width: 32%;" />
+<col style="width: 9%;" />
+<col style="width: 30%;" />
+</colgroup>
+<thead><tr>
+<th>判断</th>
+<th>依据</th>
+<th>信心</th>
+<th>观察信号</th>
+</tr></thead>
+<tbody>
+<tr><td>“一个人指挥一群 agent”成为知识工作的主流方式</td><td>Anthropic 内部 agent 时长已是员工的 6 倍；auto mode 成为默认；agent view、Routines、手机推送密集上线</td><td style="white-space: nowrap;">高</td><td>会话管理类功能的发布密度；“为 agent 做工具”类工作的占比</td></tr>
+<tr><td>能力开放与身份、用途验证深度绑定</td><td>Glasswing；Mythos 只给审核过的机构；网络安全与生命科学的验证计划</td><td style="white-space: nowrap;">高</td><td>更多行业的验证计划；企业版的身份与权限功能</td></tr>
+<tr><td>托管 agent 运行时成为企业标配，竞争从模型延伸到运行时</td><td>Managed Agents 一年内叠加记忆、编排、评分、工作流，并上线 Bedrock</td><td style="white-space: nowrap;">中高</td><td>主要能力从 beta 转 GA；上线更多云平台</td></tr>
+<tr><td>代码评审和常规审批大部分交给 agent，人转为制定审批策略</td><td>Claude Ship 已包含按策略审批的 Claude Approvals</td><td style="white-space: nowrap;">中</td><td>Claude Approvals 转 GA；审批策略文件普及</td></tr>
+<tr><td>多 agent 治理工具（审计、信誉、职责分离）成为新品类</td><td>前沿红队发现从众、合谋、内部破坏；作者明确呼吁审计记录和职责分离</td><td style="white-space: nowrap;">中</td><td>产品中出现 agent 身份、审计日志和信誉机制</td></tr>
+<tr><td>主动式 agent 走向大众</td><td>Claude Duet 预览；Cowork 会话在云端持续运行</td><td style="white-space: nowrap;">中</td><td>Duet 扩大开放范围、接入支付与更多应用</td></tr>
+<tr><td>AI 研发加速正式跨过 2 倍阈值</td><td>当前估计 1.88 倍，区间上限 2.28；8 月风险报告称已出现早期迹象</td><td style="white-space: nowrap;">中</td><td>下一份风险报告和系统卡的判定；Anthropic 承诺发布的加速分析</td></tr>
+<tr><td>专用小模型与垂直模型分走高频调用，大模型转向顾问与调度</td><td>Haiku 5.5 降价至十分之一；advisor 工具；蛋白设计中 Claude 调度公开专用模型</td><td style="white-space: nowrap;">中高</td><td>Haiku 是否继续降价；是否推出微调服务；advisor 是否接受非 Claude 执行模型</td></tr>
+</tbody>
+</table>
 
 最大的不确定性有两个。一是完全 RSI 情景下对齐能否成立，Anthropic 自己也说这是它最没有把握的部分。二是外部约束：2026 年 6 月，Fable 5 和 Mythos 5 曾因美国出口管制被暂停访问，政策可以在短期内改变最强模型能否使用。
 
