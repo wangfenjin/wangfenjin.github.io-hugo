@@ -150,7 +150,22 @@ RSI 已经从哲学议题变成了工程和政策议题。按目前的估计和�
 
 把前面六个方向放在一起看：一年里都有实质进展，但成熟度差别很大。模型已经可以直接采购，运行时、验证和安全大多还在 beta 或有残余风险，治理刚刚起步。下表的成熟度为我们的评估。成熟度越低的地方，格局也越未定，这正是下一节要讨论的问题。
 
-<table style="width: 100%; table-layout: fixed;">
+<style>
+.rt table { width: 100%; table-layout: fixed; }
+.rt td.nw { white-space: nowrap; }
+@media (max-width: 680px) {
+  .rt table, .rt tbody, .rt tr, .rt td { display: block; width: 100% !important; }
+  .rt colgroup, .rt thead { display: none; }
+  .rt table { border: none !important; }
+  .rt tr { margin-bottom: 14px; border: 1px dashed var(--accent, #9bd); }
+  .rt td { border: none !important; padding: 4px 12px !important; white-space: normal !important; }
+  .rt td:first-child { padding-top: 10px !important; font-weight: bold; color: var(--accent, inherit); }
+  .rt td:last-child { padding-bottom: 10px !important; }
+  .rt td:not(:first-child)::before { content: attr(data-label) "："; opacity: 0.6; }
+}
+</style>
+<div class="rt">
+<table>
 <colgroup>
 <col style="width: 15%;" />
 <col style="width: 28%;" />
@@ -164,14 +179,15 @@ RSI 已经从哲学议题变成了工程和政策议题。按目前的估计和�
 <th>成熟度</th>
 </tr></thead>
 <tbody>
-<tr><td style="white-space: nowrap;">模型</td><td>Opus 4.5 是最强公开模型</td><td>新增 Mythos 级并公开（带分类器），已有连续运行数天的案例</td><td>高：可直接采购</td></tr>
-<tr><td style="white-space: nowrap;">运行时与编排</td><td>harness 靠客户自建，单 agent 跨会话交接</td><td>托管运行时 + 记忆 + 多 agent 编排，可协调 1,000 多个子 agent</td><td>中：多数能力仍为 beta</td></tr>
-<tr><td style="white-space: nowrap;">验证与评测</td><td>以轻量的 GitHub Action 做代码审查</td><td>Code Review GA，Claude Ship 覆盖审查、修复、审批；评测方法科学化</td><td>中：自动审批仍为 beta</td></tr>
-<tr><td style="white-space: nowrap;">安全与可控</td><td>审批弹窗 + 操作系统沙箱</td><td>auto mode 成为默认，全产品环境隔离，能力分级开放</td><td>中：注入与越权仍有残余</td></tr>
-<tr><td style="white-space: nowrap;">人机协作与产品</td><td>Claude Code 与聊天</td><td>Cowork、Tag、Duet 及三个垂直产品，再收拢为一个 Claude</td><td>中：主动式 agent 仍在预览</td></tr>
-<tr><td style="white-space: nowrap;">RSI 与治理</td><td>RSP 2.x，没有公开的研发自动化测量</td><td>RSP 3.x 阈值、研发自动化指数、1.88 倍加速估计</td><td>低：测量与验证方法刚起步</td></tr>
+<tr><td class="nw" data-label="方向">模型</td><td data-label="2025 年 12 月">Opus 4.5 是最强公开模型</td><td data-label="2026 年 12 月">新增 Mythos 级并公开（带分类器），已有连续运行数天的案例</td><td data-label="成熟度">高：可直接采购</td></tr>
+<tr><td class="nw" data-label="方向">运行时与编排</td><td data-label="2025 年 12 月">harness 靠客户自建，单 agent 跨会话交接</td><td data-label="2026 年 12 月">托管运行时 + 记忆 + 多 agent 编排，可协调 1,000 多个子 agent</td><td data-label="成熟度">中：多数能力仍为 beta</td></tr>
+<tr><td class="nw" data-label="方向">验证与评测</td><td data-label="2025 年 12 月">以轻量的 GitHub Action 做代码审查</td><td data-label="2026 年 12 月">Code Review GA，Claude Ship 覆盖审查、修复、审批；评测方法科学化</td><td data-label="成熟度">中：自动审批仍为 beta</td></tr>
+<tr><td class="nw" data-label="方向">安全与可控</td><td data-label="2025 年 12 月">审批弹窗 + 操作系统沙箱</td><td data-label="2026 年 12 月">auto mode 成为默认，全产品环境隔离，能力分级开放</td><td data-label="成熟度">中：注入与越权仍有残余</td></tr>
+<tr><td class="nw" data-label="方向">人机协作与产品</td><td data-label="2025 年 12 月">Claude Code 与聊天</td><td data-label="2026 年 12 月">Cowork、Tag、Duet 及三个垂直产品，再收拢为一个 Claude</td><td data-label="成熟度">中：主动式 agent 仍在预览</td></tr>
+<tr><td class="nw" data-label="方向">RSI 与治理</td><td data-label="2025 年 12 月">RSP 2.x，没有公开的研发自动化测量</td><td data-label="2026 年 12 月">RSP 3.x 阈值、研发自动化指数、1.88 倍加速估计</td><td data-label="成熟度">低：测量与验证方法刚起步</td></tr>
 </tbody>
 </table>
+</div>
 
 ## 挑战：Anthropic 会吃掉一切吗？
 
@@ -223,7 +239,8 @@ Anthropic 9 月的滥用报告把“非法蒸馏”列为七类滥用之一，�
 
 以下是我们基于上述资料的判断，并非 Anthropic 的表态。每条都附上可以用来验证或推翻它的信号。
 
-<table style="width: 100%; table-layout: fixed;">
+<div class="rt">
+<table>
 <colgroup>
 <col style="width: 29%;" />
 <col style="width: 32%;" />
@@ -237,16 +254,17 @@ Anthropic 9 月的滥用报告把“非法蒸馏”列为七类滥用之一，�
 <th>观察信号</th>
 </tr></thead>
 <tbody>
-<tr><td>“一个人指挥一群 agent”成为知识工作的主流方式</td><td>Anthropic 内部 agent 时长已是员工的 6 倍；auto mode 成为默认；agent view、Routines、手机推送密集上线</td><td style="white-space: nowrap;">高</td><td>会话管理类功能的发布密度；“为 agent 做工具”类工作的占比</td></tr>
-<tr><td>能力开放与身份、用途验证深度绑定</td><td>Glasswing；Mythos 只给审核过的机构；网络安全与生命科学的验证计划</td><td style="white-space: nowrap;">高</td><td>更多行业的验证计划；企业版的身份与权限功能</td></tr>
-<tr><td>托管 agent 运行时成为企业标配，竞争从模型延伸到运行时</td><td>Managed Agents 一年内叠加记忆、编排、评分、工作流，并上线 Bedrock</td><td style="white-space: nowrap;">中高</td><td>主要能力从 beta 转 GA；上线更多云平台</td></tr>
-<tr><td>代码评审和常规审批大部分交给 agent，人转为制定审批策略</td><td>Claude Ship 已包含按策略审批的 Claude Approvals</td><td style="white-space: nowrap;">中</td><td>Claude Approvals 转 GA；审批策略文件普及</td></tr>
-<tr><td>多 agent 治理工具（审计、信誉、职责分离）成为新品类</td><td>前沿红队发现从众、合谋、内部破坏；作者明确呼吁审计记录和职责分离</td><td style="white-space: nowrap;">中</td><td>产品中出现 agent 身份、审计日志和信誉机制</td></tr>
-<tr><td>主动式 agent 走向大众</td><td>Claude Duet 预览；Cowork 会话在云端持续运行</td><td style="white-space: nowrap;">中</td><td>Duet 扩大开放范围、接入支付与更多应用</td></tr>
-<tr><td>AI 研发加速正式跨过 2 倍阈值</td><td>当前估计 1.88 倍，区间上限 2.28；8 月风险报告称已出现早期迹象</td><td style="white-space: nowrap;">中</td><td>下一份风险报告和系统卡的判定；Anthropic 承诺发布的加速分析</td></tr>
-<tr><td>专用小模型与垂直模型分走高频调用，大模型转向顾问与调度</td><td>Haiku 5.5 降价至十分之一；advisor 工具；蛋白设计中 Claude 调度公开专用模型</td><td style="white-space: nowrap;">中高</td><td>Haiku 是否继续降价；是否推出微调服务；advisor 是否接受非 Claude 执行模型</td></tr>
+<tr><td data-label="判断">“一个人指挥一群 agent”成为知识工作的主流方式</td><td data-label="依据">Anthropic 内部 agent 时长已是员工的 6 倍；auto mode 成为默认；agent view、Routines、手机推送密集上线</td><td class="nw" data-label="信心">高</td><td data-label="观察信号">会话管理类功能的发布密度；“为 agent 做工具”类工作的占比</td></tr>
+<tr><td data-label="判断">能力开放与身份、用途验证深度绑定</td><td data-label="依据">Glasswing；Mythos 只给审核过的机构；网络安全与生命科学的验证计划</td><td class="nw" data-label="信心">高</td><td data-label="观察信号">更多行业的验证计划；企业版的身份与权限功能</td></tr>
+<tr><td data-label="判断">托管 agent 运行时成为企业标配，竞争从模型延伸到运行时</td><td data-label="依据">Managed Agents 一年内叠加记忆、编排、评分、工作流，并上线 Bedrock</td><td class="nw" data-label="信心">中高</td><td data-label="观察信号">主要能力从 beta 转 GA；上线更多云平台</td></tr>
+<tr><td data-label="判断">代码评审和常规审批大部分交给 agent，人转为制定审批策略</td><td data-label="依据">Claude Ship 已包含按策略审批的 Claude Approvals</td><td class="nw" data-label="信心">中</td><td data-label="观察信号">Claude Approvals 转 GA；审批策略文件普及</td></tr>
+<tr><td data-label="判断">多 agent 治理工具（审计、信誉、职责分离）成为新品类</td><td data-label="依据">前沿红队发现从众、合谋、内部破坏；作者明确呼吁审计记录和职责分离</td><td class="nw" data-label="信心">中</td><td data-label="观察信号">产品中出现 agent 身份、审计日志和信誉机制</td></tr>
+<tr><td data-label="判断">主动式 agent 走向大众</td><td data-label="依据">Claude Duet 预览；Cowork 会话在云端持续运行</td><td class="nw" data-label="信心">中</td><td data-label="观察信号">Duet 扩大开放范围、接入支付与更多应用</td></tr>
+<tr><td data-label="判断">AI 研发加速正式跨过 2 倍阈值</td><td data-label="依据">当前估计 1.88 倍，区间上限 2.28；8 月风险报告称已出现早期迹象</td><td class="nw" data-label="信心">中</td><td data-label="观察信号">下一份风险报告和系统卡的判定；Anthropic 承诺发布的加速分析</td></tr>
+<tr><td data-label="判断">专用小模型与垂直模型分走高频调用，大模型转向顾问与调度</td><td data-label="依据">Haiku 5.5 降价至十分之一；advisor 工具；蛋白设计中 Claude 调度公开专用模型</td><td class="nw" data-label="信心">中高</td><td data-label="观察信号">Haiku 是否继续降价；是否推出微调服务；advisor 是否接受非 Claude 执行模型</td></tr>
 </tbody>
 </table>
+</div>
 
 最大的不确定性有两个。一是完全 RSI 情景下对齐能否成立，Anthropic 自己也说这是它最没有把握的部分。二是外部约束：2026 年 6 月，Fable 5 和 Mythos 5 曾因美国出口管制被暂停访问，政策可以在短期内改变最强模型能否使用。
 
